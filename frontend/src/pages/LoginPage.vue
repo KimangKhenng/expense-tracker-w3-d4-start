@@ -1,8 +1,8 @@
 <template>
   <section class="mx-auto max-w-sm">
-    <h2 class="mb-4 text-2xl font-bold">Log in</h2>
+    <h2 class="mb-4 text-2xl font-extrabold">Log in</h2>
 
-    <form class="flex flex-col gap-2 border-2 border-black bg-white p-5 shadow-[4px_4px_0_#000]">
+    <form class="flex max-w-sm flex-col gap-2 border-2 border-black bg-white p-5 shadow-[4px_4px_0_#000]">
       <label for="email" class="font-semibold">Email</label>
       <input id="email" type="email" placeholder="you@example.com" autocomplete="email"
         class="border-2 border-black bg-white p-2" />
